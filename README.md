@@ -14,12 +14,12 @@ x install gomi
 
 ## Code insight
 
-Total: **22,991** lines of code across **151** files in the top 5 languages.
+Total: **24,177** lines of code across **154** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 20,691 | 2,267 | 2,877 | 123 |
-| JavaScript | 1,587 | 180 | 128 | 18 |
+| Go | 21,641 | 2,452 | 2,919 | 125 |
+| JavaScript | 1,823 | 230 | 147 | 19 |
 | Sh | 242 | 58 | 44 | 5 |
 | Css | 163 | 12 | 13 | 1 |
 | Html | 115 | 14 | 3 | 4 |
@@ -42,18 +42,18 @@ Total: **22,991** lines of code across **151** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 156 · **Open PRs**: 0 · **Closed issues**: 47 · **Open issues**: 0 · **Commits**: 738
+- **Releases**: 43 · **Merged PRs**: 163 · **Open PRs**: 1 · **Closed issues**: 47 · **Open issues**: 0 · **Commits**: 756
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 12 | 0 | 2 | 0 | 17 |
-| last60d | 2026-09-30 | 9 | 70 | 0 | 3 | 0 | 117 |
-| 90d | 2026-08-31 | 9 | 73 | 0 | 4 | 0 | 129 |
-| last180d | 2026-06-02 | 10 | 74 | 0 | 6 | 0 | 129 |
-| 360d | 2025-12-04 | 12 | 92 | 0 | 9 | 0 | 180 |
-| last720d | 2024-12-09 | 28 | 144 | 0 | 25 | 0 | 602 |
+| 30d | 2026-10-31 | 2 | 19 | 1 | 2 | 0 | 28 |
+| last60d | 2026-10-01 | 8 | 77 | 1 | 3 | 0 | 128 |
+| 90d | 2026-09-01 | 9 | 80 | 1 | 4 | 0 | 140 |
+| last180d | 2026-06-03 | 10 | 81 | 1 | 6 | 0 | 140 |
+| 360d | 2025-12-05 | 12 | 99 | 1 | 9 | 0 | 191 |
+| last720d | 2024-12-10 | 28 | 151 | 1 | 25 | 0 | 620 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for gomi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:16:32Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:41:56Z._
