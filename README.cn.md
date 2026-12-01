@@ -14,12 +14,12 @@ x install gomi
 
 ## 代码洞察
 
-合计: **24,177** 行代码（覆盖前 5 种语言、共 **154** 个文件）。
+合计: **24,294** 行代码（覆盖前 5 种语言、共 **154** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 21,641 | 2,452 | 2,919 | 125 |
-| JavaScript | 1,823 | 230 | 147 | 19 |
+| Go | 21,760 | 2,486 | 2,928 | 125 |
+| JavaScript | 1,821 | 230 | 147 | 19 |
 | Sh | 242 | 58 | 44 | 5 |
 | Css | 163 | 12 | 13 | 1 |
 | Html | 115 | 14 | 3 | 4 |
@@ -32,41 +32,41 @@ x install gomi
 
 ## 发布
 
-- **最新版本**: `v1.12.0` (2026-11-29)
-- **最近提交**: 2026-11-29
+- **最新版本**: `v1.13.0` (2026-11-30)
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 580 · **Fork**: 17 · **开放 issue**: 47 · **贡献者**: 10
+- **Star**: 581 · **Fork**: 18 · **开放 issue**: 48 · **贡献者**: 10
 
 ## 累计统计
 
-- **发布数**: 43 · **已合并 PR**: 163 · **开放 PR**: 1 · **已关闭 issue**: 47 · **开放 issue**: 0 · **提交数**: 756
+- **发布数**: 44 · **已合并 PR**: 169 · **开放 PR**: 1 · **已关闭 issue**: 48 · **开放 issue**: 0 · **提交数**: 771
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 19 | 1 | 2 | 0 | 28 |
-| last60d | 2026-10-01 | 8 | 77 | 1 | 3 | 0 | 128 |
-| 90d | 2026-09-01 | 9 | 80 | 1 | 4 | 0 | 140 |
-| last180d | 2026-06-03 | 10 | 81 | 1 | 6 | 0 | 140 |
-| 360d | 2025-12-05 | 12 | 99 | 1 | 9 | 0 | 191 |
-| last720d | 2024-12-10 | 28 | 151 | 1 | 25 | 0 | 620 |
+| 30d | 2026-11-01 | 3 | 22 | 1 | 3 | 0 | 37 |
+| last60d | 2026-10-02 | 9 | 81 | 1 | 4 | 0 | 137 |
+| 90d | 2026-09-02 | 10 | 86 | 1 | 5 | 0 | 149 |
+| last180d | 2026-06-04 | 11 | 87 | 1 | 7 | 0 | 149 |
+| 360d | 2025-12-06 | 13 | 105 | 1 | 10 | 0 | 200 |
+| last720d | 2024-12-11 | 29 | 157 | 1 | 26 | 0 | 635 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [gomi_1.12.0_checksums.txt](https://github.com/babarot/gomi/releases/download/v1.12.0/gomi_1.12.0_checksums.txt) | 633 B | `other` |
-| [gomi_Darwin_arm64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.12.0/gomi_Darwin_arm64.tar.gz) | 4.9 MiB | `native/darwin/arm64` |
-| [gomi_Darwin_x86_64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.12.0/gomi_Darwin_x86_64.tar.gz) | 5.3 MiB | `native/darwin/x64` |
-| [gomi_Linux_arm64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.12.0/gomi_Linux_arm64.tar.gz) | 4.6 MiB | `native/linux/arm64` |
-| [gomi_Linux_armv6.tar.gz](https://github.com/babarot/gomi/releases/download/v1.12.0/gomi_Linux_armv6.tar.gz) | 4.9 MiB | `native/linux/arm` |
-| [gomi_Linux_x86_64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.12.0/gomi_Linux_x86_64.tar.gz) | 5.2 MiB | `native/linux/x64` |
-| [gomi_Windows_arm64.zip](https://github.com/babarot/gomi/releases/download/v1.12.0/gomi_Windows_arm64.zip) | 5.1 MiB | `native/win/arm64` |
-| [gomi_Windows_x86_64.zip](https://github.com/babarot/gomi/releases/download/v1.12.0/gomi_Windows_x86_64.zip) | 5.7 MiB | `native/win/x64` |
+| [gomi_1.13.0_checksums.txt](https://github.com/babarot/gomi/releases/download/v1.13.0/gomi_1.13.0_checksums.txt) | 633 B | `other` |
+| [gomi_Darwin_arm64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.13.0/gomi_Darwin_arm64.tar.gz) | 4.9 MiB | `native/darwin/arm64` |
+| [gomi_Darwin_x86_64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.13.0/gomi_Darwin_x86_64.tar.gz) | 5.3 MiB | `native/darwin/x64` |
+| [gomi_Linux_arm64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.13.0/gomi_Linux_arm64.tar.gz) | 4.7 MiB | `native/linux/arm64` |
+| [gomi_Linux_armv6.tar.gz](https://github.com/babarot/gomi/releases/download/v1.13.0/gomi_Linux_armv6.tar.gz) | 4.9 MiB | `native/linux/arm` |
+| [gomi_Linux_x86_64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.13.0/gomi_Linux_x86_64.tar.gz) | 5.2 MiB | `native/linux/x64` |
+| [gomi_Windows_arm64.zip](https://github.com/babarot/gomi/releases/download/v1.13.0/gomi_Windows_arm64.zip) | 5.1 MiB | `native/win/arm64` |
+| [gomi_Windows_x86_64.zip](https://github.com/babarot/gomi/releases/download/v1.13.0/gomi_Windows_x86_64.zip) | 5.7 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -77,4 +77,4 @@ gomi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:41:57Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:04:01Z._
