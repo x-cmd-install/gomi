@@ -48,12 +48,12 @@ Total: **24,294** lines of code across **154** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 3 | 22 | 1 | 3 | 0 | 37 |
-| last60d | 2026-10-02 | 9 | 81 | 1 | 4 | 0 | 137 |
-| 90d | 2026-09-02 | 10 | 86 | 1 | 5 | 0 | 149 |
-| last180d | 2026-06-04 | 11 | 87 | 1 | 7 | 0 | 149 |
-| 360d | 2025-12-06 | 13 | 105 | 1 | 10 | 0 | 200 |
-| last720d | 2024-12-11 | 29 | 157 | 1 | 26 | 0 | 635 |
+| 30d | 2026-11-02 | 3 | 21 | 1 | 3 | 0 | 37 |
+| last60d | 2026-10-03 | 9 | 78 | 1 | 4 | 0 | 137 |
+| 90d | 2026-09-03 | 10 | 86 | 1 | 5 | 0 | 149 |
+| last180d | 2026-06-05 | 11 | 87 | 1 | 7 | 0 | 149 |
+| 360d | 2025-12-07 | 13 | 105 | 1 | 10 | 0 | 200 |
+| last720d | 2024-12-12 | 29 | 157 | 1 | 26 | 0 | 635 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for gomi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:04:00Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:36:26Z._
