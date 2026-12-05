@@ -1,9 +1,20 @@
+- repo: nix_stable_24_05
+  srcname: gomi
+  visiblename: gomi
+  version: 1.1.6
+  origversion: null
+  status: outdated
+  summary: Replacement for UNIX rm command
+  maintainers:
+    - ozkutuk@protonmail.com
+  licenses:
+    - MIT
 - repo: aur
   srcname: gomi
   binname: gomi
   visiblename: gomi
-  version: 1.11.0
-  origversion: 1.11.0-1
+  version: 1.13.0
+  origversion: 1.13.0-1
   status: newest
   summary: Rm alternative written in Go
   maintainers:
@@ -14,8 +25,8 @@
   srcname: gomi-bin
   binname: gomi-bin
   visiblename: gomi-bin
-  version: 1.11.0
-  origversion: 1.11.0-1
+  version: 1.13.0
+  origversion: 1.13.0-1
   status: newest
   summary: Rm alternative written in Go
   maintainers:
@@ -28,7 +39,7 @@
   visiblename: sysutils/gomi
   version: 1.11.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Unix rm(1) command that can restore deleted files
   maintainers:
     - eduardo@freebsd.org
@@ -37,7 +48,7 @@
 - repo: homebrew
   srcname: gomi
   visiblename: gomi
-  version: 1.11.0
+  version: 1.13.0
   origversion: null
   status: newest
   summary: Functions like rm but with the ability to restore files
@@ -48,17 +59,6 @@
   origversion: null
   status: rolling
   summary: Functions like rm but with the ability to restore files
-- repo: nix_stable_24_05
-  srcname: gomi
-  visiblename: gomi
-  version: 1.1.6
-  origversion: null
-  status: outdated
-  summary: Replacement for UNIX rm command
-  maintainers:
-    - ozkutuk@protonmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_24_11
   srcname: gomi
   visiblename: gomi
@@ -106,10 +106,22 @@
     - ozkutuk@protonmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: gomi
+  visiblename: gomi
+  version: 1.11.0
+  origversion: null
+  status: outdated
+  summary: Replacement for UNIX rm command
+  maintainers:
+    - miguel.madrid.mencia@gmail.com
+    - ozkutuk@protonmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: gomi
   visiblename: gomi
-  version: 1.10.1
+  version: 1.11.0
   origversion: null
   status: outdated
   summary: Replacement for UNIX rm command
@@ -122,7 +134,7 @@
   srcname: gomi
   binname: gomi
   visiblename: gomi
-  version: 1.11.0
+  version: 1.13.0
   origversion: null
   status: newest
   summary: Safer alternative to the rm command, with a trash can you can restore from
