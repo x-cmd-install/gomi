@@ -38,7 +38,7 @@ Total: **24,294** lines of code across **154** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 582 · **Forks**: 18 · **Open issues**: 48 · **Contributors**: 10
+- **Stars**: 583 · **Forks**: 18 · **Open issues**: 48 · **Contributors**: 10
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **24,294** lines of code across **154** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 3 | 21 | 1 | 3 | 0 | 0 |
-| last60d | 2026-10-05 | 9 | 79 | 1 | 4 | 0 | 0 |
-| 90d | 2026-09-05 | 10 | 87 | 1 | 5 | 0 | 0 |
-| last180d | 2026-06-07 | 11 | 87 | 1 | 6 | 0 | 0 |
-| 360d | 2025-12-09 | 13 | 106 | 1 | 10 | 0 | 0 |
-| last720d | 2024-12-14 | 29 | 158 | 1 | 26 | 0 | 637 |
+| 30d | 2026-11-05 | 3 | 21 | 1 | 3 | 0 | 38 |
+| last60d | 2026-10-06 | 9 | 79 | 1 | 4 | 0 | 138 |
+| 90d | 2026-09-06 | 10 | 87 | 1 | 5 | 0 | 150 |
+| last180d | 2026-06-08 | 10 | 87 | 1 | 6 | 0 | 150 |
+| 360d | 2025-12-10 | 13 | 106 | 1 | 10 | 0 | 201 |
+| last720d | 2024-12-15 | 29 | 158 | 1 | 26 | 0 | 637 |
 
 ## Release assets
 
@@ -68,6 +68,15 @@ Total: **24,294** lines of code across **154** files in the top 5 languages.
 | [gomi_Windows_arm64.zip](https://github.com/babarot/gomi/releases/download/v1.13.0/gomi_Windows_arm64.zip) | 5.1 MiB | `native/win/arm64` |
 | [gomi_Windows_x86_64.zip](https://github.com/babarot/gomi/releases/download/v1.13.0/gomi_Windows_x86_64.zip) | 5.7 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **13** distros on [repology.org](https://repology.org/project/gomi). **4** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.13.0` | ✅ latest |
+| Nix unstable | `1.11.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for gomi lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gomi` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -77,4 +86,4 @@ Install metadata for gomi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:42:23Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T01:28:11Z._

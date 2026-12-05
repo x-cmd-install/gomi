@@ -38,7 +38,7 @@ x install gomi
 
 ## 流行度
 
-- **Star**: 582 · **Fork**: 18 · **开放 issue**: 48 · **贡献者**: 10
+- **Star**: 583 · **Fork**: 18 · **开放 issue**: 48 · **贡献者**: 10
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install gomi
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 3 | 21 | 1 | 3 | 0 | 0 |
-| last60d | 2026-10-05 | 9 | 79 | 1 | 4 | 0 | 0 |
-| 90d | 2026-09-05 | 10 | 87 | 1 | 5 | 0 | 0 |
-| last180d | 2026-06-07 | 11 | 87 | 1 | 6 | 0 | 0 |
-| 360d | 2025-12-09 | 13 | 106 | 1 | 10 | 0 | 0 |
-| last720d | 2024-12-14 | 29 | 158 | 1 | 26 | 0 | 637 |
+| 30d | 2026-11-05 | 3 | 21 | 1 | 3 | 0 | 38 |
+| last60d | 2026-10-06 | 9 | 79 | 1 | 4 | 0 | 138 |
+| 90d | 2026-09-06 | 10 | 87 | 1 | 5 | 0 | 150 |
+| last180d | 2026-06-08 | 10 | 87 | 1 | 6 | 0 | 150 |
+| 360d | 2025-12-10 | 13 | 106 | 1 | 10 | 0 | 201 |
+| last720d | 2024-12-15 | 29 | 158 | 1 | 26 | 0 | 637 |
 
 ## Release 资产
 
@@ -68,6 +68,15 @@ x install gomi
 | [gomi_Windows_arm64.zip](https://github.com/babarot/gomi/releases/download/v1.13.0/gomi_Windows_arm64.zip) | 5.1 MiB | `native/win/arm64` |
 | [gomi_Windows_x86_64.zip](https://github.com/babarot/gomi/releases/download/v1.13.0/gomi_Windows_x86_64.zip) | 5.7 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/gomi) 上共有 **13** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**8** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `1.13.0` | ✅ latest |
+| Nix unstable | `1.11.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 gomi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `gomi` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -77,4 +86,4 @@ gomi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T02:42:24Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T01:28:11Z._
