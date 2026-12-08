@@ -14,11 +14,11 @@ x install gomi
 
 ## 代码洞察
 
-合计: **25,411** 行代码（覆盖前 5 种语言、共 **156** 个文件）。
+合计: **25,790** 行代码（覆盖前 5 种语言、共 **158** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 22,734 | 2,650 | 2,977 | 126 |
+| Go | 23,113 | 2,728 | 3,009 | 128 |
 | JavaScript | 1,964 | 264 | 166 | 20 |
 | Sh | 242 | 58 | 44 | 5 |
 | Css | 163 | 12 | 13 | 1 |
@@ -32,7 +32,7 @@ x install gomi
 
 ## 发布
 
-- **最新版本**: `v1.14.0` (2026-12-05)
+- **最新版本**: `v1.14.1` (2026-12-06)
 - **最近提交**: 2026-12-06
 - **Release 含资产**: 8 个
 
@@ -42,31 +42,31 @@ x install gomi
 
 ## 累计统计
 
-- **发布数**: 45 · **已合并 PR**: 173 · **开放 PR**: 1 · **已关闭 issue**: 48 · **开放 issue**: 0 · **提交数**: 786
+- **发布数**: 46 · **已合并 PR**: 176 · **开放 PR**: 0 · **已关闭 issue**: 48 · **开放 issue**: 0 · **提交数**: 794
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 4 | 24 | 1 | 3 | 0 | 48 |
-| last60d | 2026-10-07 | 10 | 82 | 1 | 4 | 0 | 145 |
-| 90d | 2026-09-07 | 11 | 90 | 1 | 5 | 0 | 160 |
-| last180d | 2026-06-09 | 11 | 90 | 1 | 6 | 0 | 160 |
-| 360d | 2025-12-11 | 14 | 109 | 1 | 10 | 0 | 211 |
-| last720d | 2024-12-16 | 30 | 161 | 1 | 26 | 0 | 650 |
+| 30d | 2026-11-08 | 5 | 27 | 0 | 3 | 0 | 53 |
+| last60d | 2026-10-09 | 11 | 82 | 0 | 4 | 0 | 150 |
+| 90d | 2026-09-09 | 12 | 93 | 0 | 5 | 0 | 165 |
+| last180d | 2026-06-11 | 12 | 93 | 0 | 6 | 0 | 165 |
+| 360d | 2025-12-13 | 15 | 112 | 0 | 10 | 0 | 216 |
+| last720d | 2024-12-18 | 31 | 164 | 0 | 26 | 0 | 658 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [gomi_1.14.0_checksums.txt](https://github.com/babarot/gomi/releases/download/v1.14.0/gomi_1.14.0_checksums.txt) | 633 B | `other` |
-| [gomi_Darwin_arm64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.0/gomi_Darwin_arm64.tar.gz) | 4.5 MiB | `native/darwin/arm64` |
-| [gomi_Darwin_x86_64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.0/gomi_Darwin_x86_64.tar.gz) | 4.7 MiB | `native/darwin/x64` |
-| [gomi_Linux_arm64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.0/gomi_Linux_arm64.tar.gz) | 4.3 MiB | `native/linux/arm64` |
-| [gomi_Linux_armv6.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.0/gomi_Linux_armv6.tar.gz) | 4.4 MiB | `native/linux/arm` |
-| [gomi_Linux_x86_64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.0/gomi_Linux_x86_64.tar.gz) | 4.7 MiB | `native/linux/x64` |
-| [gomi_Windows_arm64.zip](https://github.com/babarot/gomi/releases/download/v1.14.0/gomi_Windows_arm64.zip) | 4.7 MiB | `native/win/arm64` |
-| [gomi_Windows_x86_64.zip](https://github.com/babarot/gomi/releases/download/v1.14.0/gomi_Windows_x86_64.zip) | 5.2 MiB | `native/win/x64` |
+| [gomi_1.14.1_checksums.txt](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_1.14.1_checksums.txt) | 633 B | `other` |
+| [gomi_Darwin_arm64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Darwin_arm64.tar.gz) | 4.5 MiB | `native/darwin/arm64` |
+| [gomi_Darwin_x86_64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Darwin_x86_64.tar.gz) | 4.7 MiB | `native/darwin/x64` |
+| [gomi_Linux_arm64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Linux_arm64.tar.gz) | 4.3 MiB | `native/linux/arm64` |
+| [gomi_Linux_armv6.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Linux_armv6.tar.gz) | 4.4 MiB | `native/linux/arm` |
+| [gomi_Linux_x86_64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Linux_x86_64.tar.gz) | 4.7 MiB | `native/linux/x64` |
+| [gomi_Windows_arm64.zip](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Windows_arm64.zip) | 4.7 MiB | `native/win/arm64` |
+| [gomi_Windows_x86_64.zip](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Windows_x86_64.zip) | 5.2 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -77,4 +77,4 @@ gomi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:46:27Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:32:05Z._

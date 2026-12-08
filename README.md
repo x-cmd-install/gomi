@@ -14,11 +14,11 @@ x install gomi
 
 ## Code insight
 
-Total: **25,411** lines of code across **156** files in the top 5 languages.
+Total: **25,790** lines of code across **158** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 22,734 | 2,650 | 2,977 | 126 |
+| Go | 23,113 | 2,728 | 3,009 | 128 |
 | JavaScript | 1,964 | 264 | 166 | 20 |
 | Sh | 242 | 58 | 44 | 5 |
 | Css | 163 | 12 | 13 | 1 |
@@ -32,7 +32,7 @@ Total: **25,411** lines of code across **156** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.14.0` (2026-12-05)
+- **Latest**: `v1.14.1` (2026-12-06)
 - **Last commit**: 2026-12-06
 - **Assets in release**: 8
 
@@ -42,31 +42,31 @@ Total: **25,411** lines of code across **156** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 173 · **Open PRs**: 1 · **Closed issues**: 48 · **Open issues**: 0 · **Commits**: 786
+- **Releases**: 46 · **Merged PRs**: 176 · **Open PRs**: 0 · **Closed issues**: 48 · **Open issues**: 0 · **Commits**: 794
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 4 | 24 | 1 | 3 | 0 | 48 |
-| last60d | 2026-10-07 | 10 | 82 | 1 | 4 | 0 | 145 |
-| 90d | 2026-09-07 | 11 | 90 | 1 | 5 | 0 | 160 |
-| last180d | 2026-06-09 | 11 | 90 | 1 | 6 | 0 | 160 |
-| 360d | 2025-12-11 | 14 | 109 | 1 | 10 | 0 | 211 |
-| last720d | 2024-12-16 | 30 | 161 | 1 | 26 | 0 | 650 |
+| 30d | 2026-11-08 | 5 | 27 | 0 | 3 | 0 | 53 |
+| last60d | 2026-10-09 | 11 | 82 | 0 | 4 | 0 | 150 |
+| 90d | 2026-09-09 | 12 | 93 | 0 | 5 | 0 | 165 |
+| last180d | 2026-06-11 | 12 | 93 | 0 | 6 | 0 | 165 |
+| 360d | 2025-12-13 | 15 | 112 | 0 | 10 | 0 | 216 |
+| last720d | 2024-12-18 | 31 | 164 | 0 | 26 | 0 | 658 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [gomi_1.14.0_checksums.txt](https://github.com/babarot/gomi/releases/download/v1.14.0/gomi_1.14.0_checksums.txt) | 633 B | `other` |
-| [gomi_Darwin_arm64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.0/gomi_Darwin_arm64.tar.gz) | 4.5 MiB | `native/darwin/arm64` |
-| [gomi_Darwin_x86_64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.0/gomi_Darwin_x86_64.tar.gz) | 4.7 MiB | `native/darwin/x64` |
-| [gomi_Linux_arm64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.0/gomi_Linux_arm64.tar.gz) | 4.3 MiB | `native/linux/arm64` |
-| [gomi_Linux_armv6.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.0/gomi_Linux_armv6.tar.gz) | 4.4 MiB | `native/linux/arm` |
-| [gomi_Linux_x86_64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.0/gomi_Linux_x86_64.tar.gz) | 4.7 MiB | `native/linux/x64` |
-| [gomi_Windows_arm64.zip](https://github.com/babarot/gomi/releases/download/v1.14.0/gomi_Windows_arm64.zip) | 4.7 MiB | `native/win/arm64` |
-| [gomi_Windows_x86_64.zip](https://github.com/babarot/gomi/releases/download/v1.14.0/gomi_Windows_x86_64.zip) | 5.2 MiB | `native/win/x64` |
+| [gomi_1.14.1_checksums.txt](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_1.14.1_checksums.txt) | 633 B | `other` |
+| [gomi_Darwin_arm64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Darwin_arm64.tar.gz) | 4.5 MiB | `native/darwin/arm64` |
+| [gomi_Darwin_x86_64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Darwin_x86_64.tar.gz) | 4.7 MiB | `native/darwin/x64` |
+| [gomi_Linux_arm64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Linux_arm64.tar.gz) | 4.3 MiB | `native/linux/arm64` |
+| [gomi_Linux_armv6.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Linux_armv6.tar.gz) | 4.4 MiB | `native/linux/arm` |
+| [gomi_Linux_x86_64.tar.gz](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Linux_x86_64.tar.gz) | 4.7 MiB | `native/linux/x64` |
+| [gomi_Windows_arm64.zip](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Windows_arm64.zip) | 4.7 MiB | `native/win/arm64` |
+| [gomi_Windows_x86_64.zip](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Windows_x86_64.zip) | 5.2 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -77,4 +77,4 @@ Install metadata for gomi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:46:25Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:32:04Z._
