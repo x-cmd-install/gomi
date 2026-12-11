@@ -48,12 +48,12 @@ Total: **25,790** lines of code across **158** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 5 | 30 | 1 | 3 | 0 | 56 |
-| last60d | 2026-10-11 | 11 | 85 | 1 | 4 | 0 | 153 |
-| 90d | 2026-09-11 | 12 | 96 | 1 | 5 | 0 | 168 |
-| last180d | 2026-06-13 | 12 | 96 | 1 | 6 | 0 | 168 |
-| 360d | 2025-12-15 | 15 | 115 | 1 | 10 | 0 | 219 |
-| last720d | 2024-12-20 | 31 | 167 | 1 | 26 | 0 | 664 |
+| 30d | 2026-11-11 | 5 | 30 | 1 | 3 | 0 | 56 |
+| last60d | 2026-10-12 | 11 | 85 | 1 | 4 | 0 | 153 |
+| 90d | 2026-09-12 | 12 | 96 | 1 | 5 | 0 | 168 |
+| last180d | 2026-06-14 | 12 | 96 | 1 | 5 | 0 | 168 |
+| 360d | 2025-12-16 | 15 | 115 | 1 | 10 | 0 | 219 |
+| last720d | 2024-12-21 | 31 | 167 | 1 | 26 | 0 | 664 |
 
 ## Release assets
 
@@ -68,6 +68,15 @@ Total: **25,790** lines of code across **158** files in the top 5 languages.
 | [gomi_Windows_arm64.zip](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Windows_arm64.zip) | 4.7 MiB | `native/win/arm64` |
 | [gomi_Windows_x86_64.zip](https://github.com/babarot/gomi/releases/download/v1.14.1/gomi_Windows_x86_64.zip) | 5.2 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **13** distros on [repology.org](https://repology.org/project/gomi). **4** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.14.1` | ✅ latest |
+| Nix unstable | `1.13.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for gomi lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gomi` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -77,4 +86,4 @@ Install metadata for gomi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:05:32Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:59:09Z._
