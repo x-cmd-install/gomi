@@ -33,27 +33,27 @@ Total: **25,790** lines of code across **158** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.14.1` (2026-12-06)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-16
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 583 · **Forks**: 18 · **Open issues**: 48 · **Contributors**: 10
+- **Stars**: 583 · **Forks**: 19 · **Open issues**: 48 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 180 · **Open PRs**: 1 · **Closed issues**: 48 · **Open issues**: 0 · **Commits**: 802
+- **Releases**: 46 · **Merged PRs**: 181 · **Open PRs**: 1 · **Closed issues**: 48 · **Open issues**: 0 · **Commits**: 805
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 5 | 31 | 1 | 3 | 0 | 54 |
-| last60d | 2026-10-16 | 11 | 86 | 1 | 4 | 0 | 154 |
-| 90d | 2026-09-16 | 12 | 97 | 1 | 5 | 0 | 169 |
-| last180d | 2026-06-18 | 12 | 97 | 1 | 5 | 0 | 169 |
-| 360d | 2025-12-20 | 15 | 116 | 1 | 10 | 0 | 220 |
-| last720d | 2024-12-25 | 31 | 168 | 1 | 26 | 0 | 666 |
+| 30d | 2026-11-17 | 5 | 31 | 1 | 3 | 0 | 56 |
+| last60d | 2026-10-18 | 11 | 87 | 1 | 4 | 0 | 156 |
+| 90d | 2026-09-18 | 12 | 98 | 1 | 5 | 0 | 171 |
+| last180d | 2026-06-20 | 12 | 98 | 1 | 5 | 0 | 171 |
+| 360d | 2025-12-22 | 15 | 117 | 1 | 10 | 0 | 222 |
+| last720d | 2024-12-27 | 31 | 169 | 1 | 26 | 0 | 669 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for gomi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:49:55Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:00:48Z._
