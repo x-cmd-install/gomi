@@ -1,3 +1,38 @@
+- repo: nix_stable_25_11
+  srcname: gomi
+  visiblename: gomi
+  version: 1.6.1
+  origversion: null
+  status: outdated
+  summary: Replacement for UNIX rm command
+  maintainers:
+    - miguel.madrid.mencia@gmail.com
+    - ozkutuk@protonmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: gomi
+  visiblename: gomi
+  version: 1.1.6
+  origversion: null
+  status: outdated
+  summary: Replacement for UNIX rm command
+  maintainers:
+    - ozkutuk@protonmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: gomi
+  visiblename: gomi
+  version: 1.6.0
+  origversion: null
+  status: outdated
+  summary: Replacement for UNIX rm command
+  maintainers:
+    - miguel.madrid.mencia@gmail.com
+    - ozkutuk@protonmail.com
+  licenses:
+    - MIT
 - repo: aur
   srcname: gomi
   binname: gomi
@@ -26,9 +61,9 @@
   srcname: sysutils/gomi
   binname: gomi
   visiblename: sysutils/gomi
-  version: 1.14.0
-  origversion: 1.14.0_1
-  status: outdated
+  version: 1.14.1
+  origversion: null
+  status: newest
   summary: Unix rm(1) command that can restore deleted files
   maintainers:
     - eduardo@freebsd.org
@@ -59,41 +94,6 @@
     - ozkutuk@protonmail.com
   licenses:
     - MIT
-- repo: nix_stable_24_11
-  srcname: gomi
-  visiblename: gomi
-  version: 1.1.6
-  origversion: null
-  status: outdated
-  summary: Replacement for UNIX rm command
-  maintainers:
-    - ozkutuk@protonmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: gomi
-  visiblename: gomi
-  version: 1.6.0
-  origversion: null
-  status: outdated
-  summary: Replacement for UNIX rm command
-  maintainers:
-    - miguel.madrid.mencia@gmail.com
-    - ozkutuk@protonmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: gomi
-  visiblename: gomi
-  version: 1.6.1
-  origversion: null
-  status: outdated
-  summary: Replacement for UNIX rm command
-  maintainers:
-    - miguel.madrid.mencia@gmail.com
-    - ozkutuk@protonmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: gomi
   visiblename: gomi
@@ -121,9 +121,9 @@
 - repo: nix_unstable
   srcname: gomi
   visiblename: gomi
-  version: 1.13.0
+  version: 1.14.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Replacement for UNIX rm command
   maintainers:
     - miguel.madrid.mencia@gmail.com
