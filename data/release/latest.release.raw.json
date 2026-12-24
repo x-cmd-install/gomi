@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 633,
       "digest": "sha256:65a2373947c1879b4f33209dd2bec14ac62ad915624d8858a5ea19d02381df60",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-22T15:33:10Z",
       "updated_at": "2026-12-22T15:33:11Z",
       "browser_download_url": "https://github.com/babarot/gomi/releases/download/v1.14.2/gomi_1.14.2_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4679812,
       "digest": "sha256:b117865953ab4e0cad179b431a90f7f601e70de218a3303a8c787e7c1eb83a5b",
-      "download_count": 8,
+      "download_count": 15,
       "created_at": "2026-12-22T15:33:09Z",
       "updated_at": "2026-12-22T15:33:10Z",
       "browser_download_url": "https://github.com/babarot/gomi/releases/download/v1.14.2/gomi_Darwin_arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4975258,
       "digest": "sha256:47e50d7f82d37cad6026defde33c8183568f0209e8babcee84a5743750773178",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-22T15:33:07Z",
       "updated_at": "2026-12-22T15:33:10Z",
       "browser_download_url": "https://github.com/babarot/gomi/releases/download/v1.14.2/gomi_Darwin_x86_64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4501430,
       "digest": "sha256:908a244f0f53f612c08aefb9be4472b18ab18eaa51361e6b5d330c928d1fee96",
-      "download_count": 9,
+      "download_count": 15,
       "created_at": "2026-12-22T15:33:07Z",
       "updated_at": "2026-12-22T15:33:08Z",
       "browser_download_url": "https://github.com/babarot/gomi/releases/download/v1.14.2/gomi_Linux_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4902781,
       "digest": "sha256:6849335f9b401570cc8d0f83e7243742cef38a5ed6a30272cb9a5e4a51514741",
-      "download_count": 20,
+      "download_count": 44,
       "created_at": "2026-12-22T15:33:07Z",
       "updated_at": "2026-12-22T15:33:08Z",
       "browser_download_url": "https://github.com/babarot/gomi/releases/download/v1.14.2/gomi_Linux_x86_64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4941879,
       "digest": "sha256:2d99b1e3ba94ab9f46932f3d34c68b38378122538cba8be13564da719113f201",
-      "download_count": 4,
+      "download_count": 7,
       "created_at": "2026-12-22T15:33:09Z",
       "updated_at": "2026-12-22T15:33:10Z",
       "browser_download_url": "https://github.com/babarot/gomi/releases/download/v1.14.2/gomi_Windows_arm64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 5432728,
       "digest": "sha256:1f5c5b93d70c843798a900c75a0cf55be5c713e77c95ffa361a15cee8264aec6",
-      "download_count": 5,
+      "download_count": 13,
       "created_at": "2026-12-22T15:33:07Z",
       "updated_at": "2026-12-22T15:33:08Z",
       "browser_download_url": "https://github.com/babarot/gomi/releases/download/v1.14.2/gomi_Windows_x86_64.zip"
