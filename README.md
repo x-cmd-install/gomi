@@ -14,11 +14,11 @@ x install gomi
 
 ## Code insight
 
-Total: **25,866** lines of code across **158** files in the top 5 languages.
+Total: **25,947** lines of code across **158** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 23,189 | 2,738 | 3,015 | 128 |
+| Go | 23,270 | 2,751 | 3,022 | 128 |
 | JavaScript | 1,964 | 264 | 166 | 20 |
 | Sh | 242 | 58 | 44 | 5 |
 | Css | 163 | 12 | 13 | 1 |
@@ -33,7 +33,7 @@ Total: **25,866** lines of code across **158** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.14.2` (2026-12-22)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-26
 - **Assets in release**: 8
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **25,866** lines of code across **158** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 192 · **Open PRs**: 0 · **Closed issues**: 49 · **Open issues**: 0 · **Commits**: 828
+- **Releases**: 47 · **Merged PRs**: 193 · **Open PRs**: 1 · **Closed issues**: 49 · **Open issues**: 0 · **Commits**: 831
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 5 | 38 | 0 | 4 | 0 | 60 |
-| last60d | 2026-10-25 | 11 | 67 | 0 | 5 | 0 | 77 |
-| 90d | 2026-09-25 | 13 | 109 | 0 | 6 | 0 | 183 |
-| last180d | 2026-06-27 | 13 | 109 | 0 | 6 | 0 | 183 |
-| 360d | 2025-12-29 | 16 | 128 | 0 | 11 | 0 | 234 |
-| last720d | 2025-01-03 | 32 | 180 | 0 | 27 | 0 | 692 |
+| 30d | 2026-11-26 | 5 | 39 | 1 | 4 | 0 | 62 |
+| last60d | 2026-10-27 | 6 | 49 | 1 | 4 | 0 | 79 |
+| 90d | 2026-09-27 | 13 | 110 | 1 | 6 | 0 | 185 |
+| last180d | 2026-06-29 | 13 | 110 | 1 | 6 | 0 | 185 |
+| 360d | 2025-12-31 | 16 | 129 | 1 | 11 | 0 | 236 |
+| last720d | 2025-01-05 | 32 | 181 | 1 | 27 | 0 | 695 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for gomi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:58:59Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:46:12Z._
