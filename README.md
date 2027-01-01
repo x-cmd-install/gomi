@@ -38,22 +38,22 @@ Total: **25,947** lines of code across **158** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 587 · **Forks**: 21 · **Open issues**: 49 · **Contributors**: 9
+- **Stars**: 588 · **Forks**: 21 · **Open issues**: 49 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 194 · **Open PRs**: 1 · **Closed issues**: 49 · **Open issues**: 0 · **Commits**: 833
+- **Releases**: 47 · **Merged PRs**: 194 · **Open PRs**: 2 · **Closed issues**: 49 · **Open issues**: 0 · **Commits**: 833
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 24 | 1 | 1 | 0 | 34 |
-| last60d | 2026-11-01 | 6 | 47 | 1 | 4 | 0 | 74 |
-| 90d | 2026-10-02 | 12 | 106 | 1 | 5 | 0 | 174 |
-| last180d | 2026-07-04 | 13 | 111 | 1 | 6 | 0 | 186 |
-| 360d | 2026-01-05 | 16 | 130 | 1 | 11 | 0 | 237 |
-| last720d | 2025-01-10 | 32 | 182 | 1 | 27 | 0 | 697 |
+| 30d | 2026-12-02 | 3 | 24 | 2 | 1 | 0 | 34 |
+| last60d | 2026-11-02 | 6 | 46 | 2 | 4 | 0 | 74 |
+| 90d | 2026-10-03 | 12 | 103 | 2 | 5 | 0 | 174 |
+| last180d | 2026-07-05 | 13 | 111 | 2 | 6 | 0 | 186 |
+| 360d | 2026-01-06 | 16 | 130 | 2 | 11 | 0 | 237 |
+| last720d | 2025-01-11 | 32 | 182 | 2 | 27 | 0 | 697 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for gomi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:09:32Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:40:53Z._
