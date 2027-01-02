@@ -33,27 +33,27 @@ Total: **25,947** lines of code across **158** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.14.2` (2026-12-22)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2027-01-01
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 588 · **Forks**: 21 · **Open issues**: 49 · **Contributors**: 9
+- **Stars**: 589 · **Forks**: 21 · **Open issues**: 49 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 194 · **Open PRs**: 2 · **Closed issues**: 49 · **Open issues**: 0 · **Commits**: 833
+- **Releases**: 47 · **Merged PRs**: 196 · **Open PRs**: 1 · **Closed issues**: 49 · **Open issues**: 0 · **Commits**: 837
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 24 | 2 | 1 | 0 | 34 |
-| last60d | 2026-11-02 | 6 | 46 | 2 | 4 | 0 | 74 |
-| 90d | 2026-10-03 | 12 | 103 | 2 | 5 | 0 | 174 |
-| last180d | 2026-07-05 | 13 | 111 | 2 | 6 | 0 | 186 |
-| 360d | 2026-01-06 | 16 | 130 | 2 | 11 | 0 | 237 |
-| last720d | 2025-01-11 | 32 | 182 | 2 | 27 | 0 | 697 |
+| 30d | 2026-12-03 | 3 | 25 | 1 | 1 | 0 | 36 |
+| last60d | 2026-11-03 | 6 | 47 | 1 | 4 | 0 | 76 |
+| 90d | 2026-10-04 | 12 | 105 | 1 | 5 | 0 | 176 |
+| last180d | 2026-07-06 | 13 | 113 | 1 | 6 | 0 | 188 |
+| 360d | 2026-01-07 | 16 | 132 | 1 | 11 | 0 | 239 |
+| last720d | 2025-01-12 | 32 | 184 | 1 | 27 | 0 | 701 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for gomi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:40:53Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:56:27Z._
